@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login tanpa email dan password</description>
+   <name>LG_003</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>I Kadek Anjuna</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>I Kadek Anjuna</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>46590d5a-225e-475c-8c33-51a4c1dd03c7</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>46590d5a-225e-475c-8c33-51a4c1dd03c7</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>61bcb48b-7bc4-41f3-8109-60f94c881f13</testCaseGuid>
+</TestCaseEntity>

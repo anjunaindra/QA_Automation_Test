@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>iframe_cf-chl-widget-khdym-gin-32f-70e</name>
+   <tag></tag>
+   <elementGuidId>a285e2ca-fc33-4f65-ae15-e76201cae2e6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#cf-chl-widget-khdym</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'cf-chl-widget-khdym']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>iframe[title=&quot;Widget containing a Cloudflare security challenge&quot;]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>iframe</value>
+      <webElementGuid>52d7d710-82e3-49ff-aa43-110f16787ba3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/khdym/0x4AAAAAAFpUHXkviaJx-l4o/auto/fbE/new/normal?lang=auto</value>
+      <webElementGuid>5cd19a74-6696-42af-980a-3570439f9b37</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>allow</name>
+      <type>Main</type>
+      <value>cross-origin-isolated; fullscreen; autoplay; keyboard-map; gamepad; xr-spatial-tracking</value>
+      <webElementGuid>ee79f635-cd4b-40c0-a54a-dca04152048b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>sandbox</name>
+      <type>Main</type>
+      <value>allow-same-origin allow-scripts allow-popups</value>
+      <webElementGuid>36fb3719-1fa3-4e8f-8ea4-7438acada18e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>cf-chl-widget-khdym</value>
+      <webElementGuid>39290ce1-2490-47fe-ba3e-3188b32ad3c8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Widget containing a Cloudflare security challenge</value>
+      <webElementGuid>f4b0c80a-a8f1-4206-872c-85a8a62b850d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>d4675528-6371-470c-82ab-62019dab4e8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1614e16653552b516227fac4938ba842</value>
+      <webElementGuid>aeb82791-a879-4a6d-aacd-b048f2e5a1b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'cf-chl-widget-khdym']</value>
+      <webElementGuid>21bf167b-7fea-4715-a42a-991c28c1d2da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/LG_002 Login valid/Page_Mobipaid  Login/div_div-  Login-32f</value>
+      <webElementGuid>9d27e677-65e1-4127-ae94-15b6301559d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element_is_shadow_root</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>36bf8802-accd-498e-a3a2-e85ee3576280</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'cf-chl-widget-khdym']</value>
+      <webElementGuid>2be76475-6b75-4ab4-9ab3-3472cff7606b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//iframe[@src = 'https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/khdym/0x4AAAAAAFpUHXkviaJx-l4o/auto/fbE/new/normal?lang=auto' and @id = 'cf-chl-widget-khdym' and @title = 'Widget containing a Cloudflare security challenge']</value>
+      <webElementGuid>4a0212e7-5e51-41d5-891a-e4173555354d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
